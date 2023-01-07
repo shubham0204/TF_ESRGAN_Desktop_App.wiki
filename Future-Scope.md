@@ -1,4 +1,4 @@
-# Future Scope
+# 🚀 Future Scope
 
 The following features/modifications are planned for the project which would improve the overall functionality of the apps.
 
